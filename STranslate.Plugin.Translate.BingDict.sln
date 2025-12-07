@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "STranslate.Plugin.Translate.BingDict", "STranslate.Plugin.Translate.BingDict\STranslate.Plugin.Translate.BingDict.csproj", "{7C67E571-47F0-11DD-7032-776FE75F4100}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C67E571-47F0-11DD-7032-776FE75F4100}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C67E571-47F0-11DD-7032-776FE75F4100}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C67E571-47F0-11DD-7032-776FE75F4100}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C67E571-47F0-11DD-7032-776FE75F4100}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8FA778D3-21D0-4258-A2ED-EEB617CB5B97}
+	EndGlobalSection
+EndGlobal

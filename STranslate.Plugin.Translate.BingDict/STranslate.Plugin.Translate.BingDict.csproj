@@ -53,6 +53,7 @@
 
         <ItemGroup>
             <PackageReference Include="STranslate.Plugin" Version="1.0.3" />
+            <PackageReference Include="AngleSharp" Version="2.2.0" />
         </ItemGroup>
 
 </Project>
